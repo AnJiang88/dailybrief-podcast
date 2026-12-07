@@ -2254,5 +2254,9 @@
   "dailybrief_2026-12-06-morning": {
     "published_at": "2026-12-06T10:11:49.965820",
     "episode_number": 564
+  },
+  "dailybrief_2026-12-06-evening": {
+    "published_at": "2026-12-06T19:11:28.308764",
+    "episode_number": 565
   }
 }
