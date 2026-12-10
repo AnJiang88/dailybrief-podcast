@@ -2290,5 +2290,9 @@
   "dailybrief_2026-12-09-afternoon": {
     "published_at": "2026-12-09T15:13:37.875537",
     "episode_number": 573
+  },
+  "dailybrief_2026-12-09-evening": {
+    "published_at": "2026-12-09T21:12:19.974850",
+    "episode_number": 574
   }
 }
