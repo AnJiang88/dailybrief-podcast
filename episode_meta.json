@@ -2502,5 +2502,9 @@
   "dailybrief_2027-01-01-morning": {
     "published_at": "2027-01-01T12:33:43.321726",
     "episode_number": 626
+  },
+  "dailybrief_2027-01-01-evening": {
+    "published_at": "2027-01-01T19:40:44.400130",
+    "episode_number": 627
   }
 }
